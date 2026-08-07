@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+*.spec
+
+# Runtime and local data
+data.json
+data.json.*
+intraday-*.json
+market-calendars.json
+backups/
+*-profile/
+test-profile*/
+exe-smoke-profile*/
+
+# Test and design artifacts
+*.log
+*.tmp
+*.bak
+audit-*.png
+*-qa.png
+*-preview.png
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
